@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>k-NN Clustering (Vanilla)</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main>
+      <h1>k-NN Clustering (Red / Blue)</h1>
+      <section class="controls">
+  <label>Points: <input id="numPoints" type="number" min="10" max="2000" value="200"></label>
+        <button id="regen">Regenerate</button>
+        <label>k: <input id="kVal" type="number" min="1" max="50" value="5"></label>
+        <button id="classify">Classify Selected</button>
+        <span id="result" aria-live="polite"></span>
+      </section>
+
+      <div class="canvas-wrap">
+        <canvas id="canvas" width="800" height="600"></canvas>
+      </div>
+
+      <p class="hint">Click on the plane to place a black point to classify. Click "Classify Selected" to run k-NN.</p>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
